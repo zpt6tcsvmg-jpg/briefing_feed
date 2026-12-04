@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+ <channel>
+  <title>The Briefing</title>
+  <link>https://zpt6tcsvmg-jpg.github.io/briefing_feed/</link>
+  <language>en</language>
+  <description>A daily news briefing for an investor in Tokyo: markets, the day&#x27;s biggest stories, credit, and industry and regulatory news. Written and voiced by AI.</description>
+  <itunes:author>The Briefing</itunes:author>
+  <itunes:image href="https://zpt6tcsvmg-jpg.github.io/briefing_feed/cover.jpg"/>
+  <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>Yes</itunes:block>
+  <lastBuildDate>Fri, 04 Dec 2026 12:10:18 +0900</lastBuildDate>
+  <item>
+   <title>Friday 4 December 2026</title>
+   <guid isPermaLink="false">briefing-2026-12-04</guid>
+   <pubDate>Fri, 04 Dec 2026 08:45:00 +0900</pubDate>
+   <enclosure url="https://zpt6tcsvmg-jpg.github.io/briefing_feed/episodes/2026-12-04/episode.mp3" length="5744893" type="audio/mpeg"/>
+   <itunes:duration>00:05:59</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+   <podcast:transcript url="https://zpt6tcsvmg-jpg.github.io/briefing_feed/episodes/2026-12-04/transcript.vtt" type="text/vtt"/>
+   <description><![CDATA[<p><b>THE BRIEFING — Fri 4 Dec 2026 · 08:45 JST · 6 min</b></p>
+<p><b>MARKETS</b><br>• <b>S&amp;P 500 +0.06%</b> — The NSA encryption warning lifted cybersecurity stocks, offsetting losses in crypto-linked shares and Salesforce. <a href="https://swingfolio.com/daily/us/2026-12-03/afternoon">[Source 1]</a> <a href="https://investrade.com/market-review-december-03-2026/">[Source 2]</a><br>• <b>Nikkei 225 +1.61% (Thursday close)</b> — Sixth straight gain led by chip stocks; no single catalyst beyond the AI-share rebound. <a href="https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-61-prozent-higher-as-tech-shares-lead-gains/70605016">[Source]</a><br>• <b>USD/JPY ~160.6</b> — Yen held small gains after Katayama and Bessent agreed to coordinate closely on currencies with urgency. <a href="https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises">[Source 1]</a> <a href="https://theedgemalaysia.com/node/828436">[Source 2]</a></p>
+<p><b>LEAD</b><br>• <b>Huang admits Nvidia chips are being smuggled into China</b> — In a four-hour Senate hearing, Huang made the admission for the first time but denied Nvidia knowingly sold restricted chips there. <a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony">[Source 1]</a> <a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html">[Source 2]</a> <a href="https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways">[Source 3]</a></p>
+<p><b>SECOND</b><br>• <b>Trump says Fed chair Warsh called him before rate decision</b> — Trump argued for lower rates as the Fed is expected to hike next week; the US jobs report is due tonight. <a href="https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html">[Source 1]</a> <a href="https://www.investing.com/news/economy-news/trump-says-fed-chair-warsh-called-him-ahead-of-rate-decision-5065577">[Source 2]</a></p>
+<p><b>CREDIT</b><br>• <b>Cable One nears grace-period deadline on missed payment</b> — The $3.55bn-debt cable operator has warned of possible Chapter 11; its grace period runs out in mid-December. <a href="https://lightreading.com/finance/cable-one-skips-10m-interest-payment-as-mega-broadband-deal-drags-on">[Source 1]</a> <a href="https://www.fierce-network.com/broadband/cable-one-optimum-fight-survival-after-tough-q3">[Source 2]</a></p>
+<p><b>INDUSTRY</b><br>• (nothing qualified today)</p>
+<p><b>MAJOR NEWS</b><br>• (nothing qualified today)</p>
+<p><b>CONSIDERED, NOT INCLUDED</b><br>• WMO: strongest El Niño on record to run well into 2027 <a href="https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868879">[Link]</a><br>• UK regulator tells banks to prepare for AI-driven encryption risks <a href="https://srnnews.com/uk-watchdog-urges-banks-to-prepare-for-ai-driven-cryptography-risks/">[Link]</a><br>• US ISM services index beats forecasts at 55.8 <a href="https://stocknow.ai/en/breaking-news/y2we4rnr6v7dlq06b7uun3rx/newsquawk-daily-asia-pac-opening-news-4th-december-2026">[Link]</a><br>• Russell US indexes&#x27; first December reconstitution takes effect Dec 11 <a href="https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-schedule">[Link]</a><br>• South Korea&#x27;s top court upholds Kim Keon-hee&#x27;s five-year sentence <a href="https://urgent.news/2026/12/03/friday-dec-4-2026">[Link]</a></p>
+]]></description>
+   <content:encoded><![CDATA[<p><b>THE BRIEFING — Fri 4 Dec 2026 · 08:45 JST · 6 min</b></p>
+<p><b>MARKETS</b><br>• <b>S&amp;P 500 +0.06%</b> — The NSA encryption warning lifted cybersecurity stocks, offsetting losses in crypto-linked shares and Salesforce. <a href="https://swingfolio.com/daily/us/2026-12-03/afternoon">[Source 1]</a> <a href="https://investrade.com/market-review-december-03-2026/">[Source 2]</a><br>• <b>Nikkei 225 +1.61% (Thursday close)</b> — Sixth straight gain led by chip stocks; no single catalyst beyond the AI-share rebound. <a href="https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-61-prozent-higher-as-tech-shares-lead-gains/70605016">[Source]</a><br>• <b>USD/JPY ~160.6</b> — Yen held small gains after Katayama and Bessent agreed to coordinate closely on currencies with urgency. <a href="https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises">[Source 1]</a> <a href="https://theedgemalaysia.com/node/828436">[Source 2]</a></p>
+<p><b>LEAD</b><br>• <b>Huang admits Nvidia chips are being smuggled into China</b> — In a four-hour Senate hearing, Huang made the admission for the first time but denied Nvidia knowingly sold restricted chips there. <a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony">[Source 1]</a> <a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html">[Source 2]</a> <a href="https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways">[Source 3]</a></p>
+<p><b>SECOND</b><br>• <b>Trump says Fed chair Warsh called him before rate decision</b> — Trump argued for lower rates as the Fed is expected to hike next week; the US jobs report is due tonight. <a href="https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html">[Source 1]</a> <a href="https://www.investing.com/news/economy-news/trump-says-fed-chair-warsh-called-him-ahead-of-rate-decision-5065577">[Source 2]</a></p>
+<p><b>CREDIT</b><br>• <b>Cable One nears grace-period deadline on missed payment</b> — The $3.55bn-debt cable operator has warned of possible Chapter 11; its grace period runs out in mid-December. <a href="https://lightreading.com/finance/cable-one-skips-10m-interest-payment-as-mega-broadband-deal-drags-on">[Source 1]</a> <a href="https://www.fierce-network.com/broadband/cable-one-optimum-fight-survival-after-tough-q3">[Source 2]</a></p>
+<p><b>INDUSTRY</b><br>• (nothing qualified today)</p>
+<p><b>MAJOR NEWS</b><br>• (nothing qualified today)</p>
+<p><b>CONSIDERED, NOT INCLUDED</b><br>• WMO: strongest El Niño on record to run well into 2027 <a href="https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868879">[Link]</a><br>• UK regulator tells banks to prepare for AI-driven encryption risks <a href="https://srnnews.com/uk-watchdog-urges-banks-to-prepare-for-ai-driven-cryptography-risks/">[Link]</a><br>• US ISM services index beats forecasts at 55.8 <a href="https://stocknow.ai/en/breaking-news/y2we4rnr6v7dlq06b7uun3rx/newsquawk-daily-asia-pac-opening-news-4th-december-2026">[Link]</a><br>• Russell US indexes&#x27; first December reconstitution takes effect Dec 11 <a href="https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-schedule">[Link]</a><br>• South Korea&#x27;s top court upholds Kim Keon-hee&#x27;s five-year sentence <a href="https://urgent.news/2026/12/03/friday-dec-4-2026">[Link]</a></p>
+]]></content:encoded>
+  </item>
+ </channel>
+</rss>
